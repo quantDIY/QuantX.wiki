@@ -19,4 +19,4 @@ All strategy development and deployment in QuantX happens in the backend.
 - Strategies are deployed and managed by the backend.
 - The backend exposes control endpoints for starting/stopping strategies, viewing logs, and adjusting parameters.
 
-For more on extending or interacting with the backend, see [Working With QuantX](./WorkingWithQuantX.md).
+For more on extending or interacting with the backend, see [Working With QuantX](./WorkingWithQuantX).
