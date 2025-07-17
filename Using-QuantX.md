@@ -36,4 +36,4 @@
 - If the frontend shows no data, check backend server and websocket connections.
 - All errors and logs are available in the backend logs.
 
-See [FAQ](./FAQ.md) for common issues.
+See [FAQ](./FAQ) for common issues.
