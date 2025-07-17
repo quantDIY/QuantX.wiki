@@ -26,5 +26,5 @@ QuantX is built on a **backend-first** principle. All business logic—including
 - **Websockets:** For real-time updates (e.g., price feeds, execution logs).
 - **Redis:** For pub/sub or caching needs.
 
-For frontend details, see [Frontend Design](./Frontend.md).
-For backend details, see [Backend Layer](./Backend.md).
+For frontend details, see [Frontend Design](./Frontend).
+For backend details, see [Backend Layer](./Backend).
