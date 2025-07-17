@@ -9,7 +9,7 @@ QuantX is a **backend-first application** for quantitative research and trading,
 - **Frontend as Presentation:** The React/Electron frontend displays data from the backend via websockets or Redis but does not contain any trading logic or use React hooks for data fetching.
 - **Electron for Moat:** Using Electron ensures the app runs in a dedicated environment, avoiding competition with browser tabs and providing a polished user experience.
 
-For a detailed technical overview, see [Architecture](./Architecture.md).
+For a detailed technical overview, see [Architecture](./Architecture-Overview.md).
 
 ---
 
